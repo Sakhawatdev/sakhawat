@@ -1,305 +1,841 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sakhawat Hossain — CSE Instructor, Software Developer and AI Enthusiast">
-  <title>Sakhawat Hossain | Portfolio</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sakhawat Hossain — CSE Instructor, Software Developer and AI Enthusiast"
+    />
+    <title>Sakhawat Hossain | Portfolio</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-</head>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  </head>
 
-<body>
-  <nav class="navbar gsap-nav">
-    <div class="container nav-container">
-      <a href="#summary" class="logo">SAKHAWAT<span>.</span></a>
+  <body>
+    <nav class="navbar gsap-nav">
+      <div class="container nav-container">
+        <a href="#summary" class="logo">SAKHAWAT<span>.</span></a>
 
-      <div class="nav-right">
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-          <i class="fas fa-bars"></i>
-        </button>
+        <div class="nav-right">
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
 
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#summary" data-en="Summary" data-bn="সারসংক্ষেপ">Summary</a></li>
-          <li><a href="#skills" data-en="Skills" data-bn="দক্ষতা">Skills</a></li>
-          <li><a href="#experience" data-en="Experience" data-bn="অভিজ্ঞতা">Experience</a></li>
-          <li><a href="#projects" data-en="Projects" data-bn="প্রজেক্ট">Projects</a></li>
-          <li><a href="#education" data-en="Education" data-bn="শিক্ষা">Education</a></li>
-          <li><a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a></li>
-        </ul>
+          <ul class="nav-links" id="navLinks">
+            <li>
+              <a href="#summary" data-en="Summary" data-bn="সারসংক্ষেপ"
+                >Summary</a
+              >
+            </li>
+            <li>
+              <a href="#skills" data-en="Skills" data-bn="দক্ষতা">Skills</a>
+            </li>
+            <li>
+              <a href="#experience" data-en="Experience" data-bn="অভিজ্ঞতা"
+                >Experience</a
+              >
+            </li>
+            <li>
+              <a href="#projects" data-en="Projects" data-bn="প্রজেক্ট"
+                >Projects</a
+              >
+            </li>
+            <li>
+              <a href="#education" data-en="Education" data-bn="শিক্ষা"
+                >Education</a
+              >
+            </li>
+            <li>
+              <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+            </li>
+          </ul>
 
-        <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">
-          <span>BN</span><span>/</span><span>EN</span>
-        </button>
-      </div>
-    </div>
-  </nav>
-
-  <main class="container">
-    <section id="summary" class="hero-section">
-      <div class="hero-wrapper">
-        <div class="hero-content">
-          <span class="eyebrow gsap-hero" data-en="WELCOME TO MY PORTFOLIO" data-bn="আমার পোর্টফোলিওতে স্বাগতম">WELCOME TO MY PORTFOLIO</span>
-
-          <h1 id="hero-title" class="gsap-hero">
-            Hello, I'm <span>Sakhawat</span>
-          </h1>
-
-          <h2 id="hero-subtitle" class="gsap-hero">
-            CSE Instructor <b>•</b> Software Developer <b>•</b> AI Enthusiast
-          </h2>
-
-          <p id="hero-desc" class="hero-desc gsap-hero">
-            A Computer Science professional with experience in software development, web application development, and technology education. Skilled in Python, Django, React.js, Node.js, and MySQL, with hands-on experience in developing modern, user-friendly web applications and management systems.
-          </p>
-
-          <div class="hero-buttons gsap-hero">
-            <a href="Sakhawat_Resume.pdf" download class="btn btn-primary" id="btn-cv">
-              <i class="fas fa-download"></i> Download CV
-            </a>
-            <a href="#contact" class="btn btn-outline" data-en="Let's Connect" data-bn="যোগাযোগ করুন">Let's Connect</a>
-          </div>
-
-          <div class="hero-tech gsap-hero">
-            <span>Python</span>
-            <span>Django</span>
-            <span>React.js</span>
-            <span>AI / ML</span>
-          </div>
-        </div>
-
-        <div class="hero-image-wrap gsap-hero-img">
-          <div class="hero-glow"></div>
-          <div class="hero-image">
-            <img src="images/profile.jpg" alt="Sakhawat Hossain" class="profile-img" width="300" height="300">
-          </div>
-          <div class="floating-card floating-card-one"><i class="fas fa-code"></i><span>Developer</span></div>
-          <div class="floating-card floating-card-two"><i class="fas fa-brain"></i><span>AI / ML</span></div>
+          <button
+            class="lang-btn"
+            id="langToggle"
+            type="button"
+            aria-label="Switch language"
+          >
+            <span>BN</span><span>/</span><span>EN</span>
+          </button>
         </div>
       </div>
-    </section>
+    </nav>
 
-    <section id="skills" class="section gsap-section">
-      <div class="section-heading">
-        <span class="section-number">01</span>
-        <h2 class="section-title" id="title-skills">Technical Skills</h2>
-      </div>
+    <main class="container">
+      <section id="summary" class="hero-section">
+        <div class="hero-wrapper">
+          <div class="hero-content">
+            <span
+              class="eyebrow gsap-hero"
+              data-en="WELCOME TO MY PORTFOLIO"
+              data-bn="আমার পোর্টফোলিওতে স্বাগতম"
+              >WELCOME TO MY PORTFOLIO</span
+            >
 
-      <div class="skills-categories-grid">
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-code"></i><h3 data-en="Languages" data-bn="প্রোগ্রামিং ভাষা">Languages</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">Python</span><span class="skill-badge">C</span><span class="skill-badge">C++</span>
-            <span class="skill-badge">Java</span><span class="skill-badge">PHP</span><span class="skill-badge">JavaScript</span>
-          </div>
-        </div>
+            <h1 id="hero-title" class="gsap-hero">
+              Hello, I'm <span>Sakhawat</span>
+            </h1>
 
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-laptop-code"></i><h3 data-en="Web & App" data-bn="ওয়েব ও অ্যাপ">Web & App</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">HTML5</span><span class="skill-badge">CSS3</span><span class="skill-badge">Bootstrap</span>
-            <span class="skill-badge">Tailwind CSS</span><span class="skill-badge">React.js</span><span class="skill-badge">Django</span><span class="skill-badge">REST APIs</span>
-          </div>
-        </div>
+            <h2 id="hero-subtitle" class="gsap-hero">
+              CSE Instructor <b>•</b> Software Developer <b>•</b> AI Enthusiast
+            </h2>
 
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-database"></i><h3 data-en="Databases" data-bn="ডেটাবেস">Databases</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">MySQL</span><span class="skill-badge">SQLite</span><span class="skill-badge">Firebase</span>
-          </div>
-        </div>
+            <p id="hero-desc" class="hero-desc gsap-hero">
+              A Computer Science professional with experience in software
+              development, web application development, and technology
+              education. Skilled in Python, Django, React.js, Node.js, and
+              MySQL, with hands-on experience in developing modern,
+              user-friendly web applications and management systems.
+            </p>
 
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-chart-line"></i><h3 data-en="Data & ML" data-bn="ডেটা ও ML">Data & ML</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">NumPy</span><span class="skill-badge">Pandas</span><span class="skill-badge">Scikit-learn</span>
-          </div>
-        </div>
+            <div class="hero-buttons gsap-hero">
+              <a
+                href="Sakhawat_Hossain_update_CV.pdf"
+                download
+                class="btn btn-primary"
+                id="btn-cv"
+              >
+                <i class="fas fa-download"></i> Download CV
+              </a>
+              <a
+                href="#contact"
+                class="btn btn-outline"
+                data-en="Let's Connect"
+                data-bn="যোগাযোগ করুন"
+                >Let's Connect</a
+              >
+            </div>
 
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-wrench"></i><h3 data-en="Tools" data-bn="টুলস">Tools</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">Git</span><span class="skill-badge">GitHub</span><span class="skill-badge">VS Code</span>
-            <span class="skill-badge">Draw.io</span><span class="skill-badge">Linux</span><span class="skill-badge">MS Office</span>
-          </div>
-        </div>
-
-        <div class="skill-category-card gsap-card">
-          <div class="category-header"><i class="fas fa-palette"></i><h3 data-en="Design" data-bn="ডিজাইন">Design</h3></div>
-          <div class="skills-list">
-            <span class="skill-badge">Adobe Photoshop</span><span class="skill-badge">Adobe Illustrator</span><span class="skill-badge">Canva</span>
-          </div>
-          <p class="design-desc" data-en="Logo & brand identity, vector art, image retouching, social media & marketing collateral, print and mockups."
-             data-bn="লোগো ও ব্র্যান্ড আইডেন্টিটি, ভেক্টর আর্ট, ইমেজ রিটাচিং, সোশ্যাল মিডিয়া ও মার্কেটিং ডিজাইন, প্রিন্ট এবং মকআপ।">
-            Logo & brand identity, vector art, image retouching, social media & marketing collateral, print and mockups.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="section gsap-section">
-      <div class="section-heading"><span class="section-number">02</span><h2 class="section-title" id="title-exp">Experience</h2></div>
-
-      <div class="experience-container">
-        <article class="exp-card gsap-card">
-          <div class="exp-header">
-            <i class="fas fa-briefcase exp-icon"></i>
-            <h3 class="exp-title" data-en="Instructor" data-bn="ইন্সট্রাক্টর">Instructor</h3>
-            <span class="exp-type-badge" data-en="Full-Time" data-bn="ফুল-টাইম">Full-Time</span>
-          </div>
-          <h4 class="exp-company">Confidence Polytechnic Institute</h4>
-          <div class="exp-meta">
-            <span><i class="fas fa-location-dot"></i> Manikganj, Bangladesh</span>
-            <span><i class="fas fa-calendar-days"></i> 2024 – Present</span>
-          </div>
-          <p class="exp-description"
-             data-en="Serving as Acting Head of the Department (In-Charge), overseeing curriculum delivery, departmental scheduling and student supervision. Supervising final-year student projects from proposal through implementation and defence."
-             data-bn="বিভাগীয় প্রধান (ইন-চার্জ) হিসেবে কারিকুলাম পরিচালনা, বিভাগীয় সময়সূচি ও শিক্ষার্থী তত্ত্বাবধানের দায়িত্ব পালন করছি। ফাইনাল-ইয়ার শিক্ষার্থীদের প্রজেক্ট প্রস্তাবনা থেকে বাস্তবায়ন ও ডিফেন্স পর্যন্ত তত্ত্বাবধান করছি।">
-            Serving as Acting Head of the Department (In-Charge), overseeing curriculum delivery, departmental scheduling and student supervision. Supervising final-year student projects from proposal through implementation and defence.
-          </p>
-          <div class="exp-courses-section">
-            <span class="exp-courses-label" data-en="ASSIGNED RESPONSIBILITIES & COURSES" data-bn="দায়িত্ব ও কোর্সসমূহ">ASSIGNED RESPONSIBILITIES & COURSES</span>
-            <div class="exp-tag-list">
-              <span class="exp-tag">Object Oriented Programming</span><span class="exp-tag">Database Management Systems</span>
-              <span class="exp-tag">Web Design & Development</span><span class="exp-tag">Computer Networks</span>
-              <span class="exp-tag">Microprocessor & Microcontroller</span><span class="exp-tag">Project Work-I</span>
+            <div class="hero-tech gsap-hero">
+              <span>Python</span>
+              <span>Django</span>
+              <span>React.js</span>
+              <span>AI / ML</span>
             </div>
           </div>
-        </article>
 
-        <article class="exp-card gsap-card">
-          <div class="exp-header">
-            <i class="fas fa-briefcase exp-icon"></i>
-            <h3 class="exp-title" data-en="Co-Founder & Chief Information Officer (CIO)" data-bn="সহ-প্রতিষ্ঠাতা ও চিফ ইনফরমেশন অফিসার (CIO)">Co-Founder & Chief Information Officer (CIO)</h3>
-            <span class="exp-type-badge" data-en="Startup" data-bn="স্টার্টআপ">Startup</span>
+          <div class="hero-image-wrap gsap-hero-img">
+            <div class="hero-glow"></div>
+            <div class="hero-image">
+              <img
+                src="images/profile.jpg"
+                alt="Sakhawat Hossain"
+                class="profile-img"
+                width="300"
+                height="300"
+              />
+            </div>
+            <div class="floating-card floating-card-one">
+              <i class="fas fa-code"></i><span>Developer</span>
+            </div>
+            <div class="floating-card floating-card-two">
+              <i class="fas fa-brain"></i><span>AI / ML</span>
+            </div>
           </div>
-          <h4 class="exp-company">Niharon Technologies <a href="https://niharon-info.web.app" target="_blank" rel="noopener noreferrer" class="exp-link" aria-label="Visit Niharon Technologies"><i class="fas fa-arrow-up-right-from-square"></i></a></h4>
-          <div class="exp-meta">
-            <span><i class="fas fa-location-dot"></i> Dhaka, Bangladesh</span>
-            <span><i class="fas fa-calendar-days"></i> 2021 – 2023</span>
+        </div>
+      </section>
+
+      <section id="skills" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2 class="section-title" id="title-skills">Technical Skills</h2>
+        </div>
+
+        <div class="skills-categories-grid">
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-code"></i>
+              <h3 data-en="Languages" data-bn="প্রোগ্রামিং ভাষা">Languages</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">Python</span
+              ><span class="skill-badge">C</span
+              ><span class="skill-badge">C++</span>
+              <span class="skill-badge">Java</span
+              ><span class="skill-badge">PHP</span
+              ><span class="skill-badge">JavaScript</span>
+            </div>
           </div>
-          <p class="exp-description"
-             data-en="Co-founded a technology startup building educational and utility mobile applications. Led technical operations, product development and technology strategy as CIO."
-             data-bn="শিক্ষামূলক ও ইউটিলিটি মোবাইল অ্যাপ্লিকেশন তৈরির একটি প্রযুক্তি স্টার্টআপ সহ-প্রতিষ্ঠা করেছি। CIO হিসেবে টেকনিক্যাল অপারেশন, প্রোডাক্ট ডেভেলপমেন্ট ও প্রযুক্তি কৌশল পরিচালনা করেছি।">
-            Co-founded a technology startup building educational and utility mobile applications. Led technical operations, product development and technology strategy as CIO.
-          </p>
-          <div class="exp-courses-section">
-            <span class="exp-courses-label" data-en="KEY SKILLS & AREAS" data-bn="মূল দক্ষতা ও ক্ষেত্র">KEY SKILLS & AREAS</span>
-            <div class="exp-tag-list"><span class="exp-tag">Product Development</span><span class="exp-tag">Tech Strategy</span><span class="exp-tag">Digital Marketing</span><span class="exp-tag">Team Leadership</span></div>
+
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-laptop-code"></i>
+              <h3 data-en="Web & App" data-bn="ওয়েব ও অ্যাপ">Web & App</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">HTML5</span
+              ><span class="skill-badge">CSS3</span
+              ><span class="skill-badge">Bootstrap</span>
+              <span class="skill-badge">Tailwind CSS</span
+              ><span class="skill-badge">React.js</span
+              ><span class="skill-badge">Django</span
+              ><span class="skill-badge">REST APIs</span>
+            </div>
           </div>
-        </article>
-      </div>
-    </section>
 
-    <section id="projects" class="section gsap-section">
-      <div class="section-heading"><span class="section-number">03</span><h2 class="section-title" id="title-proj">Projects</h2></div>
-      <div class="projects-grid">
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">Miftah Shop — Online Bookstore</h3><a href="https://miftahshop.com/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Miftah Shop"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Responsive commercial bookstore built with React.js, Node.js and MySQL, featuring a searchable catalogue, category browsing and a mobile-first storefront." data-bn="React.js, Node.js ও MySQL দিয়ে তৈরি একটি রেসপনসিভ অনলাইন বুকস্টোর; এতে সার্চ, ক্যাটাগরি ব্রাউজিং এবং মোবাইল-ফার্স্ট স্টোরফ্রন্ট রয়েছে।">Responsive commercial bookstore built with React.js, Node.js and MySQL, featuring a searchable catalogue, category browsing and a mobile-first storefront.</p>
-          <div class="project-tags"><span class="project-badge">React.js</span><span class="project-badge">Node.js</span><span class="project-badge">MySQL</span></div>
-        </article>
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-database"></i>
+              <h3 data-en="Databases" data-bn="ডেটাবেস">Databases</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">MySQL</span
+              ><span class="skill-badge">SQLite</span
+              ><span class="skill-badge">Firebase</span>
+            </div>
+          </div>
 
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">Manikganj Helpline — Community Service Directory</h3><a href="https://manikganjhelpline.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Manikganj Helpline"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Community-focused web platform providing quick access to emergency contacts and local service listings." data-bn="জরুরি যোগাযোগ নম্বর ও স্থানীয় সেবার তথ্য দ্রুত খুঁজে পাওয়ার জন্য তৈরি একটি কমিউনিটি-ভিত্তিক ওয়েব প্ল্যাটফর্ম।">Community-focused web platform providing quick access to emergency contacts and local service listings.</p>
-          <div class="project-tags"><span class="project-badge">React.js</span><span class="project-badge">JavaScript</span><span class="project-badge">CSS</span></div>
-        </article>
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-chart-line"></i>
+              <h3 data-en="Data & ML" data-bn="ডেটা ও ML">Data & ML</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">NumPy</span
+              ><span class="skill-badge">Pandas</span
+              ><span class="skill-badge">Scikit-learn</span>
+            </div>
+          </div>
 
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">JOSB — Journal Publication Management System</h3><a href="http://josb.net/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View JOSB"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Web-based journal management platform with role-based access for Admin, Author, Reviewer and Commenter, streamlining medical journal submission, peer review and publication." data-bn="Admin, Author, Reviewer ও Commenter-এর role-based access সমৃদ্ধ একটি জার্নাল ম্যানেজমেন্ট প্ল্যাটফর্ম, যা submission, peer review ও publication প্রক্রিয়া সহজ করে।">Web-based journal management platform with role-based access for Admin, Author, Reviewer and Commenter, streamlining medical journal submission, peer review and publication.</p>
-          <div class="project-tags"><span class="project-badge">Django</span><span class="project-badge">MySQL</span><span class="project-badge">JavaScript</span></div>
-        </article>
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-wrench"></i>
+              <h3 data-en="Tools" data-bn="টুলস">Tools</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">Git</span
+              ><span class="skill-badge">GitHub</span
+              ><span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Draw.io</span
+              ><span class="skill-badge">Linux</span
+              ><span class="skill-badge">MS Office</span>
+            </div>
+          </div>
 
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">RGC Hospital Information Website</h3><a href="https://rgceyehospital.com/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View RGC Hospital"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Responsive hospital information website presenting doctor profiles, department listings and service details through a clean interface." data-bn="ডাক্তার প্রোফাইল, বিভাগ এবং সেবার তথ্য উপস্থাপনকারী একটি রেসপনসিভ হাসপাতাল ইনফরমেশন ওয়েবসাইট।">Responsive hospital information website presenting doctor profiles, department listings and service details through a clean interface.</p>
-          <div class="project-tags"><span class="project-badge">React.js</span><span class="project-badge">Node.js</span><span class="project-badge">MySQL</span></div>
-        </article>
+          <div class="skill-category-card gsap-card">
+            <div class="category-header">
+              <i class="fas fa-palette"></i>
+              <h3 data-en="Design" data-bn="ডিজাইন">Design</h3>
+            </div>
+            <div class="skills-list">
+              <span class="skill-badge">Adobe Photoshop</span
+              ><span class="skill-badge">Adobe Illustrator</span
+              ><span class="skill-badge">Canva</span>
+            </div>
+            <p
+              class="design-desc"
+              data-en="Logo & brand identity, vector art, image retouching, social media & marketing collateral, print and mockups."
+              data-bn="লোগো ও ব্র্যান্ড আইডেন্টিটি, ভেক্টর আর্ট, ইমেজ রিটাচিং, সোশ্যাল মিডিয়া ও মার্কেটিং ডিজাইন, প্রিন্ট এবং মকআপ।"
+            >
+              Logo & brand identity, vector art, image retouching, social media
+              & marketing collateral, print and mockups.
+            </p>
+          </div>
+        </div>
+      </section>
 
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">AhoronBD — E-commerce Website</h3><a href="https://ahoronbd.com/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View AhoronBD"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Client e-commerce storefront using HTML, CSS, JavaScript and Firebase, with responsive UI and Firebase-backed product and order data." data-bn="HTML, CSS, JavaScript ও Firebase ব্যবহার করে তৈরি ক্লায়েন্ট ই-কমার্স স্টোরফ্রন্ট; এতে রেসপনসিভ UI এবং Firebase-ভিত্তিক product ও order data রয়েছে।">Client e-commerce storefront using HTML, CSS, JavaScript and Firebase, with responsive UI and Firebase-backed product and order data.</p>
-          <div class="project-tags"><span class="project-badge">HTML</span><span class="project-badge">CSS</span><span class="project-badge">JavaScript</span><span class="project-badge">Firebase</span></div>
-        </article>
+      <section id="experience" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2 class="section-title" id="title-exp">Experience</h2>
+        </div>
 
-        <article class="project-card gsap-card">
-          <div class="project-header"><h3 class="project-title">Unix IT Institute — Educational Website</h3><a href="https://sakhawatdev.github.io/unixit/" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Unix IT"><i class="fas fa-arrow-up-right-from-square"></i></a></div>
-          <p class="project-desc" data-en="Responsive educational institute website featuring course information, student resources, admission details and an intuitive interface." data-bn="কোর্স, শিক্ষার্থী রিসোর্স, ভর্তি তথ্য এবং সহজ ব্যবহারযোগ্য ইন্টারফেসসহ একটি রেসপনসিভ শিক্ষা প্রতিষ্ঠানের ওয়েবসাইট।">Responsive educational institute website featuring course information, student resources, admission details and an intuitive interface.</p>
-          <div class="project-tags"><span class="project-badge">HTML</span><span class="project-badge">CSS</span><span class="project-badge">JavaScript</span></div>
-        </article>
-      </div>
-    </section>
+        <div class="experience-container">
+          <article class="exp-card gsap-card">
+            <div class="exp-header">
+              <i class="fas fa-briefcase exp-icon"></i>
+              <h3 class="exp-title" data-en="Instructor" data-bn="ইন্সট্রাক্টর">
+                Instructor
+              </h3>
+              <span
+                class="exp-type-badge"
+                data-en="Full-Time"
+                data-bn="ফুল-টাইম"
+                >Full-Time</span
+              >
+            </div>
+            <h4 class="exp-company">Confidence Polytechnic Institute</h4>
+            <div class="exp-meta">
+              <span
+                ><i class="fas fa-location-dot"></i> Manikganj, Bangladesh</span
+              >
+              <span><i class="fas fa-calendar-days"></i> 2024 – Present</span>
+            </div>
+            <p
+              class="exp-description"
+              data-en="Serving as Acting Head of the Department (In-Charge), overseeing curriculum delivery, departmental scheduling and student supervision. Supervising final-year student projects from proposal through implementation and defence."
+              data-bn="বিভাগীয় প্রধান (ইন-চার্জ) হিসেবে কারিকুলাম পরিচালনা, বিভাগীয় সময়সূচি ও শিক্ষার্থী তত্ত্বাবধানের দায়িত্ব পালন করছি। ফাইনাল-ইয়ার শিক্ষার্থীদের প্রজেক্ট প্রস্তাবনা থেকে বাস্তবায়ন ও ডিফেন্স পর্যন্ত তত্ত্বাবধান করছি।"
+            >
+              Serving as Acting Head of the Department (In-Charge), overseeing
+              curriculum delivery, departmental scheduling and student
+              supervision. Supervising final-year student projects from proposal
+              through implementation and defence.
+            </p>
+            <div class="exp-courses-section">
+              <span
+                class="exp-courses-label"
+                data-en="ASSIGNED RESPONSIBILITIES & COURSES"
+                data-bn="দায়িত্ব ও কোর্সসমূহ"
+                >ASSIGNED RESPONSIBILITIES & COURSES</span
+              >
+              <div class="exp-tag-list">
+                <span class="exp-tag">Object Oriented Programming</span
+                ><span class="exp-tag">Database Management Systems</span>
+                <span class="exp-tag">Web Design & Development</span
+                ><span class="exp-tag">Computer Networks</span>
+                <span class="exp-tag">Microprocessor & Microcontroller</span
+                ><span class="exp-tag">Project Work-I</span>
+              </div>
+            </div>
+          </article>
 
-    <section id="in-progress" class="section gsap-section">
-      <div class="section-heading"><span class="section-number">04</span><h2 class="section-title" id="title-prog">Projects in Progress</h2></div>
-      <div class="projects-grid">
-        <article class="project-card progress-card gsap-card">
-          <div class="project-header"><h3 class="project-title">AI-Powered E-Commerce System <span class="progress-badge">In Progress</span></h3></div>
-          <p class="project-desc" data-en="Developing an intelligent e-commerce platform with Product Recommendation, Voice Search, AI Chatbot, Fraud Detection and Customer Behavior Analysis." data-bn="Product Recommendation, Voice Search, AI Chatbot, Fraud Detection এবং Customer Behavior Analysis সমৃদ্ধ একটি intelligent e-commerce platform তৈরি করছি।">Developing an intelligent e-commerce platform with Product Recommendation, Voice Search, AI Chatbot, Fraud Detection and Customer Behavior Analysis.</p>
-          <div class="project-tags"><span class="project-badge">Python</span><span class="project-badge">Django</span><span class="project-badge">Scikit-learn</span><span class="project-badge">Pandas</span><span class="project-badge">SQLite</span></div>
-        </article>
+          <article class="exp-card gsap-card">
+            <div class="exp-header">
+              <i class="fas fa-briefcase exp-icon"></i>
+              <h3
+                class="exp-title"
+                data-en="Co-Founder & Chief Information Officer (CIO)"
+                data-bn="সহ-প্রতিষ্ঠাতা ও চিফ ইনফরমেশন অফিসার (CIO)"
+              >
+                Co-Founder & Chief Information Officer (CIO)
+              </h3>
+              <span class="exp-type-badge" data-en="Startup" data-bn="স্টার্টআপ"
+                >Startup</span
+              >
+            </div>
+            <h4 class="exp-company">
+              Niharon Technologies
+              <a
+                href="https://niharon-info.web.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="exp-link"
+                aria-label="Visit Niharon Technologies"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </h4>
+            <div class="exp-meta">
+              <span><i class="fas fa-location-dot"></i> Dhaka, Bangladesh</span>
+              <span><i class="fas fa-calendar-days"></i> 2021 – 2023</span>
+            </div>
+            <p
+              class="exp-description"
+              data-en="Co-founded a technology startup focused on developing web applications and designing database models for various digital solutions."
+              data-bn="বিভিন্ন ডিজিটাল সমাধানের জন্য ওয়েব অ্যাপ্লিকেশন তৈরি এবং ডেটাবেস মডেল ডিজাইনের লক্ষ্যে একটি প্রযুক্তিভিত্তিক স্টার্টআপের সহ-প্রতিষ্ঠাতা হিসেবে কাজ করেছি।"
+            >
+              Co-founded a technology startup building educational and utility
+              mobile applications. Led technical operations, product development
+              and technology strategy as CIO.
+            </p>
+            <div class="exp-courses-section">
+              <span
+                class="exp-courses-label"
+                data-en="KEY SKILLS & AREAS"
+                data-bn="মূল দক্ষতা ও ক্ষেত্র"
+                >KEY SKILLS & AREAS</span
+              >
+              <div class="exp-tag-list">
+                <span class="exp-tag">Product Development</span
+                ><span class="exp-tag">Tech Strategy</span
+                ><span class="exp-tag">Digital Marketing</span
+                ><span class="exp-tag">Team Leadership</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <article class="project-card progress-card gsap-card">
-          <div class="project-header"><h3 class="project-title">District Management System <span class="progress-badge">In Progress</span></h3></div>
-          <p class="project-desc" data-en="Developing a web-based district information management platform for administrative, demographic and service-related data with role-based access control." data-bn="প্রশাসনিক, জনসংখ্যা ও সেবা-সম্পর্কিত তথ্য ব্যবস্থাপনার জন্য role-based access control সমৃদ্ধ একটি district information management platform তৈরি করছি।">Developing a web-based district information management platform for administrative, demographic and service-related data with role-based access control.</p>
-          <div class="project-tags"><span class="project-badge">Django</span><span class="project-badge">Python</span><span class="project-badge">MySQL</span><span class="project-badge">JavaScript</span></div>
-        </article>
-      </div>
-    </section>
+      <section id="projects" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h2 class="section-title" id="title-proj">Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">Student Notice Generator</h3>
+              <a
+                href="https://cpinotice.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Student Notice Generator"
+              >
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
 
-    <section id="education" class="section gsap-section">
-      <div class="section-heading"><span class="section-number">05</span><h2 class="section-title" id="title-edu">Education</h2></div>
-      <div class="education-grid">
-        <article class="card education-card gsap-card">
-          <span class="edu-icon"><i class="fas fa-graduation-cap"></i></span>
-          <div><h3>Bangladesh University of Business & Technology (BUBT)</h3><p class="edu-degree">Bachelor of Science in Computer Science and Engineering</p><div class="edu-meta"><span><i class="fas fa-location-dot"></i> Dhaka</span><span><i class="fas fa-calendar-days"></i> 2022 – 2026</span></div></div>
-        </article>
+            <p
+              class="project-desc"
+              data-en="A web-based notice generator designed for educational institutions, built with HTML, CSS and JavaScript. Allows teachers and administrators to create, customize and generate professional student notices quickly and efficiently."
+              data-bn="HTML, CSS ও JavaScript দিয়ে তৈরি শিক্ষাপ্রতিষ্ঠানের জন্য একটি ওয়েবভিত্তিক নোটিশ জেনারেটর। এর মাধ্যমে শিক্ষক ও প্রশাসকরা সহজেই শিক্ষার্থীদের জন্য বিভিন্ন ধরনের নোটিশ তৈরি, কাস্টমাইজ এবং প্রফেশনাল ফরম্যাটে প্রস্তুত করতে পারেন।"
+            >
+              A web-based notice generator designed for educational
+              institutions, built with HTML, CSS and JavaScript. Allows teachers
+              and administrators to create, customize and generate professional
+              student notices quickly and efficiently.
+            </p>
 
-        <article class="card education-card gsap-card">
-          <span class="edu-icon"><i class="fas fa-graduation-cap"></i></span>
-          <div><h3>Munshiganj Polytechnic Institute</h3><p class="edu-degree">Diploma in Engineering — Computer Science & Technology</p><div class="edu-meta"><span><i class="fas fa-location-dot"></i> Munshiganj</span><span><i class="fas fa-calendar-days"></i> 2017 – 2022</span></div></div>
-        </article>
+            <div class="project-tags">
+              <span class="project-badge">HTML5</span>
+              <span class="project-badge">CSS3</span>
+              <span class="project-badge">JavaScript</span>
+            </div>
+          </article>
 
-        <article class="card education-card gsap-card">
-          <span class="edu-icon"><i class="fas fa-school"></i></span>
-          <div><h3>Manikganj Technical School and College (MTSC)</h3><p class="edu-degree">Secondary School Certificate</p><div class="edu-meta"><span><i class="fas fa-location-dot"></i> Manikganj</span><span><i class="fas fa-calendar-days"></i> 2015 – 2017</span></div></div>
-        </article>
-      </div>
-    </section>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">Assignment Page Generator</h3>
+              <a
+                href="https://cpiassignment.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Miftah Shop"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="A web-based assignment and lab report cover page generator built with HTML, CSS and JavaScript. Enables students to enter their academic information, preview customized cover pages and download them as JPG images without requiring a database."
+              data-bn="HTML, CSS ও JavaScript দিয়ে তৈরি একটি ওয়েবভিত্তিক অ্যাসাইনমেন্ট ও ল্যাব রিপোর্ট কভার পেজ জেনারেটর। এর মাধ্যমে শিক্ষার্থীরা নিজেদের একাডেমিক তথ্য যুক্ত করে কভার পেজ তৈরি, প্রিভিউ এবং JPG ফরম্যাটে ডাউনলোড করতে পারে।"
+            >
+              A web-based assignment and lab report cover page generator built
+              with HTML, CSS and JavaScript. Enables students to enter their
+              academic information, preview customized cover pages and download
+              them as JPG images without requiring a database.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">HTML</span
+              ><span class="project-badge">CSS</span
+              ><span class="project-badge">Java Script</span>
+            </div>
+          </article>
 
-    <section id="certifications" class="section gsap-section">
-      <div class="section-heading"><span class="section-number">06</span><h2 class="section-title" id="title-cert">Certifications</h2></div>
-      <div class="cert-grid">
-        <article class="card cert-card gsap-card"><i class="fas fa-award"></i><div><h3>Web Design — Learning & Earning Development Project (LEDP), ICT Division, Bangladesh</h3><p>200-hour online training covering HTML, CSS, Bootstrap, JavaScript and responsive web design.</p><small>Online Academy — 2020</small></div></article>
-        <article class="card cert-card gsap-card"><i class="fas fa-award"></i><div><h3>Web Development — Creative IT Institute</h3><p>60-hour training in PHP, HTML, CSS, JavaScript and MySQL under the internship programme of Munshiganj Polytechnic Institute.</p><small>Creative IT Institute — 2021</small></div></article>
-      </div>
-    </section>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">Assignment Page Generator</h3>
+              <a
+                href="https://cpiassignment.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Miftah Shop"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="A web-based assignment and lab report cover page generator built with HTML, CSS and JavaScript. Enables students to enter their academic information, preview customized cover pages and download them as JPG images without requiring a database."
+              data-bn="HTML, CSS ও JavaScript দিয়ে তৈরি একটি ওয়েবভিত্তিক অ্যাসাইনমেন্ট ও ল্যাব রিপোর্ট কভার পেজ জেনারেটর। এর মাধ্যমে শিক্ষার্থীরা নিজেদের একাডেমিক তথ্য যুক্ত করে কভার পেজ তৈরি, প্রিভিউ এবং JPG ফরম্যাটে ডাউনলোড করতে পারে।"
+            >
+              A web-based assignment and lab report cover page generator built
+              with HTML, CSS and JavaScript. Enables students to enter their
+              academic information, preview customized cover pages and download
+              them as JPG images without requiring a database.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">HTML</span
+              ><span class="project-badge">CSS</span
+              ><span class="project-badge">Java Script</span>
+            </div>
+          </article>
 
-    <section id="contact" class="section gsap-section contact-section">
-      <div class="section-heading"><span class="section-number">07</span><h2 class="section-title" id="title-contact">Get in Touch</h2></div>
-      <p class="contact-intro" data-en="Have a project, collaboration or teaching opportunity? Feel free to connect." data-bn="কোনো প্রজেক্ট, সহযোগিতা বা শিক্ষাদানের সুযোগ নিয়ে কথা বলতে চান? যোগাযোগ করতে পারেন।">Have a project, collaboration or teaching opportunity? Feel free to connect.</p>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">Miftah Shop — Online Bookstore</h3>
+              <a
+                href="https://miftahshop.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Miftah Shop"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Responsive commercial bookstore built with React.js, Node.js and MySQL, featuring a searchable catalogue, category browsing and a mobile-first storefront."
+              data-bn="React.js, Node.js ও MySQL দিয়ে তৈরি একটি রেসপনসিভ অনলাইন বুকস্টোর; এতে সার্চ, ক্যাটাগরি ব্রাউজিং এবং মোবাইল-ফার্স্ট স্টোরফ্রন্ট রয়েছে।"
+            >
+              Responsive commercial bookstore built with React.js, Node.js and
+              MySQL, featuring a searchable catalogue, category browsing and a
+              mobile-first storefront.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">React.js</span
+              ><span class="project-badge">Node.js</span
+              ><span class="project-badge">MySQL</span>
+            </div>
+          </article>
 
-      <div class="contact-socials">
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-card facebook gsap-social"><i class="fab fa-facebook-f"></i><span>Facebook</span></a>
-        <a href="https://www.instagram.com/sakhawat_hossain_rony" target="_blank" rel="noopener noreferrer" class="social-card instagram gsap-social"><i class="fab fa-instagram"></i><span>Instagram</span></a>
-        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" class="social-card linkedin gsap-social"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
-        <a href="https://t.me/yourusername" target="_blank" rel="noopener noreferrer" class="social-card telegram gsap-social"><i class="fab fa-telegram-plane"></i><span>Telegram</span></a>
-        <a href="https://wa.me/8801700000000" target="_blank" rel="noopener noreferrer" class="social-card whatsapp gsap-social"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
-      </div>
-    </section>
-  </main>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">
+                Manikganj Helpline — Community Service Directory
+              </h3>
+              <a
+                href="https://manikganjhelpline.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Manikganj Helpline"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Community-focused web platform providing quick access to emergency contacts and local service listings."
+              data-bn="জরুরি যোগাযোগ নম্বর ও স্থানীয় সেবার তথ্য দ্রুত খুঁজে পাওয়ার জন্য তৈরি একটি কমিউনিটি-ভিত্তিক ওয়েব প্ল্যাটফর্ম।"
+            >
+              Community-focused web platform providing quick access to emergency
+              contacts and local service listings.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">React.js</span
+              ><span class="project-badge">JavaScript</span
+              ><span class="project-badge">CSS</span>
+            </div>
+          </article>
 
-  <footer><p>&copy; <span id="year">2026</span> Sakhawat Hossain. All rights reserved.</p></footer>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">
+                JOSB — Journal Publication Management System
+              </h3>
+              <a
+                href="http://josb.net/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View JOSB"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Web-based journal management platform with role-based access for Admin, Author, Reviewer and Commenter, streamlining medical journal submission, peer review and publication."
+              data-bn="Admin, Author, Reviewer ও Commenter-এর role-based access সমৃদ্ধ একটি জার্নাল ম্যানেজমেন্ট প্ল্যাটফর্ম, যা submission, peer review ও publication প্রক্রিয়া সহজ করে।"
+            >
+              Web-based journal management platform with role-based access for
+              Admin, Author, Reviewer and Commenter, streamlining medical
+              journal submission, peer review and publication.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">Django</span
+              ><span class="project-badge">MySQL</span
+              ><span class="project-badge">JavaScript</span>
+            </div>
+          </article>
 
-  <script src="js/main.js"></script>
-</body>
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">RGC Hospital Information Website</h3>
+              <a
+                href="https://rgceyehospital.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View RGC Hospital"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Responsive hospital information website presenting doctor profiles, department listings and service details through a clean interface."
+              data-bn="ডাক্তার প্রোফাইল, বিভাগ এবং সেবার তথ্য উপস্থাপনকারী একটি রেসপনসিভ হাসপাতাল ইনফরমেশন ওয়েবসাইট।"
+            >
+              Responsive hospital information website presenting doctor
+              profiles, department listings and service details through a clean
+              interface.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">React.js</span
+              ><span class="project-badge">Node.js</span
+              ><span class="project-badge">MySQL</span>
+            </div>
+          </article>
+
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">AhoronBD — E-commerce Website</h3>
+              <a
+                href="https://ahoronbd.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View AhoronBD"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Client e-commerce storefront using HTML, CSS, JavaScript and Firebase, with responsive UI and Firebase-backed product and order data."
+              data-bn="HTML, CSS, JavaScript ও Firebase ব্যবহার করে তৈরি ক্লায়েন্ট ই-কমার্স স্টোরফ্রন্ট; এতে রেসপনসিভ UI এবং Firebase-ভিত্তিক product ও order data রয়েছে।"
+            >
+              Client e-commerce storefront using HTML, CSS, JavaScript and
+              Firebase, with responsive UI and Firebase-backed product and order
+              data.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">HTML</span
+              ><span class="project-badge">CSS</span
+              ><span class="project-badge">JavaScript</span
+              ><span class="project-badge">Firebase</span>
+            </div>
+          </article>
+
+          <article class="project-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">
+                Unix IT Institute — Educational Website
+              </h3>
+              <a
+                href="https://sakhawatdev.github.io/unixit/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Unix IT"
+                ><i class="fas fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Responsive educational institute website featuring course information, student resources, admission details and an intuitive interface."
+              data-bn="কোর্স, শিক্ষার্থী রিসোর্স, ভর্তি তথ্য এবং সহজ ব্যবহারযোগ্য ইন্টারফেসসহ একটি রেসপনসিভ শিক্ষা প্রতিষ্ঠানের ওয়েবসাইট।"
+            >
+              Responsive educational institute website featuring course
+              information, student resources, admission details and an intuitive
+              interface.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">HTML</span
+              ><span class="project-badge">CSS</span
+              ><span class="project-badge">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="in-progress" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <h2 class="section-title" id="title-prog">Projects in Progress</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card progress-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">
+                AI-Powered E-Commerce System
+                <span class="progress-badge">In Progress</span>
+              </h3>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Developing an intelligent e-commerce platform with Product Recommendation, Voice Search, AI Chatbot, Fraud Detection and Customer Behavior Analysis."
+              data-bn="Product Recommendation, Voice Search, AI Chatbot, Fraud Detection এবং Customer Behavior Analysis সমৃদ্ধ একটি intelligent e-commerce platform তৈরি করছি।"
+            >
+              Developing an intelligent e-commerce platform with Product
+              Recommendation, Voice Search, AI Chatbot, Fraud Detection and
+              Customer Behavior Analysis.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">Python</span
+              ><span class="project-badge">Django</span
+              ><span class="project-badge">Scikit-learn</span
+              ><span class="project-badge">Pandas</span
+              ><span class="project-badge">SQLite</span>
+            </div>
+          </article>
+
+          <article class="project-card progress-card gsap-card">
+            <div class="project-header">
+              <h3 class="project-title">
+                District Management System
+                <span class="progress-badge">In Progress</span>
+              </h3>
+            </div>
+            <p
+              class="project-desc"
+              data-en="Developing a web-based district information management platform for administrative, demographic and service-related data with role-based access control."
+              data-bn="প্রশাসনিক, জনসংখ্যা ও সেবা-সম্পর্কিত তথ্য ব্যবস্থাপনার জন্য role-based access control সমৃদ্ধ একটি district information management platform তৈরি করছি।"
+            >
+              Developing a web-based district information management platform
+              for administrative, demographic and service-related data with
+              role-based access control.
+            </p>
+            <div class="project-tags">
+              <span class="project-badge">Django</span
+              ><span class="project-badge">Python</span
+              ><span class="project-badge">MySQL</span
+              ><span class="project-badge">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">05</span>
+          <h2 class="section-title" id="title-edu">Education</h2>
+        </div>
+        <div class="education-grid">
+          <article class="card education-card gsap-card">
+            <span class="edu-icon"><i class="fas fa-graduation-cap"></i></span>
+            <div>
+              <h3>Bangladesh University of Business & Technology (BUBT)</h3>
+              <p class="edu-degree">
+                Bachelor of Science in Computer Science and Engineering
+              </p>
+              <div class="edu-meta">
+                <span><i class="fas fa-location-dot"></i> Dhaka</span
+                ><span><i class="fas fa-calendar-days"></i> 2022 – 2026</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card education-card gsap-card">
+            <span class="edu-icon"><i class="fas fa-graduation-cap"></i></span>
+            <div>
+              <h3>Munshiganj Polytechnic Institute</h3>
+              <p class="edu-degree">
+                Diploma in Engineering — Computer Science & Technology
+              </p>
+              <div class="edu-meta">
+                <span><i class="fas fa-location-dot"></i> Munshiganj</span
+                ><span><i class="fas fa-calendar-days"></i> 2017 – 2022</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card education-card gsap-card">
+            <span class="edu-icon"><i class="fas fa-school"></i></span>
+            <div>
+              <h3>Manikganj Technical School and College (MTSC)</h3>
+              <p class="edu-degree">Secondary School Certificate</p>
+              <div class="edu-meta">
+                <span><i class="fas fa-location-dot"></i> Manikganj</span
+                ><span><i class="fas fa-calendar-days"></i> 2015 – 2017</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="section gsap-section">
+        <div class="section-heading">
+          <span class="section-number">06</span>
+          <h2 class="section-title" id="title-cert">Certifications</h2>
+        </div>
+        <div class="cert-grid">
+          <article class="card cert-card gsap-card">
+            <i class="fas fa-award"></i>
+            <div>
+              <h3>
+                Web Design — Learning & Earning Development Project (LEDP), ICT
+                Division, Bangladesh
+              </h3>
+              <p>
+                200-hour online training covering HTML, CSS, Bootstrap,
+                JavaScript and responsive web design.
+              </p>
+              <small>Online Academy — 2020</small>
+            </div>
+          </article>
+          <article class="card cert-card gsap-card">
+            <i class="fas fa-award"></i>
+            <div>
+              <h3>Web Development — Creative IT Institute</h3>
+              <p>
+                60-hour training in PHP, HTML, CSS, JavaScript and MySQL under
+                the internship programme of Munshiganj Polytechnic Institute.
+              </p>
+              <small>Creative IT Institute — 2021</small>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section gsap-section contact-section">
+        <div class="section-heading">
+          <span class="section-number">07</span>
+          <h2 class="section-title" id="title-contact">Get in Touch</h2>
+        </div>
+        <p
+          class="contact-intro"
+          data-en="Have a project, collaboration or teaching opportunity? Feel free to connect."
+          data-bn="কোনো প্রজেক্ট, সহযোগিতা বা শিক্ষাদানের সুযোগ নিয়ে কথা বলতে চান? যোগাযোগ করতে পারেন।"
+        >
+          Have a project, collaboration or teaching opportunity? Feel free to
+          connect.
+        </p>
+
+        <div class="contact-socials">
+          <a
+            href="https://www.facebook.com/sakhawat.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card facebook gsap-social"
+            ><i class="fab fa-facebook-f"></i><span>Facebook</span></a
+          >
+          <a
+            href="https://www.instagram.com/sakhawat_hossain_rony"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card instagram gsap-social"
+            ><i class="fab fa-instagram"></i><span>Instagram</span></a
+          >
+          <a
+            href="https://www.linkedin.com/in/sakhawathossaindev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card linkedin gsap-social"
+            ><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a
+          >
+          <a
+            href="https://t.me/8801765279821"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card telegram gsap-social"
+            ><i class="fab fa-telegram-plane"></i><span>Telegram</span></a
+          >
+          <a
+            href="https://wa.me/8801765279821"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card whatsapp gsap-social"
+            ><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; <span id="year"></span> Sakhawat Hossain. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
 </html>
